@@ -1,5 +1,7 @@
 # Jeffrey Haen
 
+![Profile banner](assets/profile-header.png)
+
 ## Selected work
 
 - **[az-axi](https://github.com/jeffreyhaen/az-axi)** — Agent-ergonomic CLI for Azure
