@@ -1,5 +1,3 @@
-# Jeffrey Haen
-
 ![Profile banner](assets/profile-header.png)
 
 ## Selected work
